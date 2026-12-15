@@ -84,7 +84,7 @@ const Services = () => {
             <div className="my-8 font-display text-5xl font-bold">
               ${service.price}
             </div>
-
+            
             <ul className="mb-10 flex-1 space-y-4">
               {service.features.map((feature) => (
                 <li key={feature} className="flex items-center gap-3 text-sm">

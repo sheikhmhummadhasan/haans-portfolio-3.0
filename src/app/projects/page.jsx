@@ -18,10 +18,10 @@ const projects = [
     category: "Full Stack",
     description:
       "A modern study room booking platform where students can explore rooms, make reservations, and manage their bookings.",
-    image: "/projects/studynook.png",
+    image: "/studynook.png",
     technologies: ["Next.js", "Express.js", "MongoDB", "Better Auth"],
-    liveUrl: "",
-    githubUrl: "",
+    liveUrl: "https://studynook-frontend-five.vercel.app/",
+    githubUrl: "https://github.com/sheikhmhummadhasan/studyNook-frontend-2.0",
     featured: true,
   },
   {
@@ -30,22 +30,22 @@ const projects = [
     category: "Full Stack",
     description:
       "A modern job platform connecting job seekers with recruiters through an intuitive dashboard and job management experience.",
-    image: "/projects/hairloop.png",
+    image: "/hairloop.png.png",
     technologies: ["Next.js", "Tailwind CSS", "MongoDB", "Better Auth"],
-    liveUrl: "",
-    githubUrl: "",
+    liveUrl: "https://hairloop-forntend.vercel.app/",
+    githubUrl: "https://github.com/sheikhmhummadhasan/hairloop-forentend",
     featured: true,
   },
   {
     _id: "project-3",
-    title: "Wanderlust",
+    title: "TicketBari",
     category: "Full Stack",
     description:
       "A travel-focused web application designed to help users discover destinations and manage their travel bookings.",
-    image: "/projects/wanderlust.png",
+    image: "/ticketBari.png",
     technologies: ["React", "Node.js", "Express.js", "MongoDB"],
-    liveUrl: "",
-    githubUrl: "",
+    liveUrl: "https://ph-assinment-10-frontend.vercel.app/",
+    githubUrl: "https://github.com/sheikhmhummadhasan/PH-Assinment-10-Frontend",
     featured: false,
   },
   {
@@ -54,9 +54,33 @@ const projects = [
     category: "Frontend",
     description:
       "A minimalist personal portfolio showcasing my skills, selected projects, services, and development journey.",
-    image: "/projects/portfolio.png",
+    image: "/hasanPortfolio.png",
     technologies: ["Next.js", "Tailwind CSS", "JavaScript"],
-    liveUrl: "",
+    liveUrl: "https://haans-portfolio-3-0.vercel.app/",
+    githubUrl: "https://github.com/sheikhmhummadhasan/haans-portfolio-3.0",
+    featured: false,
+  },
+  {
+    _id: "project-5",
+    title: "Dr ABM Kamrul Hasan",
+    category: "Frontend",
+    description:
+      "A minimalist personal portfolio showcasing my skills, selected projects, services, and development journey.",
+    image: "/drabmkamrulhasan.png",
+    technologies: ["Next.js", "Tailwind CSS", "JavaScript"],
+    liveUrl: "https://drabmkamrulhasan.com",
+    githubUrl: "https://github.com/sheikhmhummadhasan/-dr-abm-kamrul-hasan-website",
+    featured: false,
+  },
+  {
+    _id: "project-6",
+    title: "WanderLust",
+    category: "MERN",
+    description:
+      "A minimalist personal portfolio showcasing my skills, selected projects, services, and development journey.",
+    image: "/wanderlust.png",
+    technologies: ["Next.js", "Tailwind CSS", "JavaScript"],
+    liveUrl: "https://wanderlust-forentend.vercel.app/",
     githubUrl: "",
     featured: false,
   },
@@ -167,7 +191,7 @@ const ProjectsPage = () => {
                       aria-label={`${project.title} GitHub`}
                       className="rounded-full border border-[#D6D3CD] p-3 transition-colors hover:bg-[#1A1A1A] hover:text-white"
                     >
-
+                      <FaGithub sixe={18}/>
                     </a>
                   )}
 
@@ -235,6 +259,7 @@ const ProjectsPage = () => {
         </div>
       </section>
     </main>
+    
   );
 };
 
